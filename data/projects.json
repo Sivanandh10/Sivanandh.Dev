@@ -1,28 +1,86 @@
 [
   {
-    "id": "2",
-    "title": "Performance Landing Pages",
-    "description": "Lightning fast landing pages demonstrating absolute focus on business conversions, SEO, and speed.",
-    "result": "Achieved perfect Lighthouse scores.",
+    "id": "1774812957027",
+    "title": "College Management Portal",
+    "description": "A centralized system for managing student records, academic workflows, and institutional operations with a focus on efficiency and usability.",
+    "result": "Improved administrative efficiency and reduced manual workload",
     "tech": [
-      "React",
-      "GSAP",
-      "TailwindCSS"
+      "PHP",
+      "Laravel",
+      "JavaScript",
+      "Tailwind CSS",
+      "MySQL"
     ],
-    "link": "https://recilens.com",
-    "imageUrl": "/uploads/1774809251875-hero-bg.png"
+    "link": "http://erode-sengunthar.ac.in/ocvs",
+    "imageUrl": "/uploads/1774812957012-Screenshot_2026-03-30_010356.png"
   },
   {
-    "id": "3",
-    "title": "Corporate Dashboard",
-    "description": "Enterprise level analytics processing engine built with a sleek minimalistic interface.",
+    "id": "1774813146484",
+    "title": "Hackfest 2K24 Event Website",
+    "description": "A dynamic event website designed to showcase event details, registrations, and updates for a college-level hackathon.",
+    "result": "Streamlined event communication and improved participant engagement",
     "tech": [
       "React",
-      "Laravel",
-      "SQL",
-      "AWS"
+      "Tailwind",
+      "JavaScript",
+      "Tailwind CSS"
     ],
-    "result": "Streamlined intelligence operations.",
-    "link": ""
+    "link": "https://www.linkedin.com/posts/sivanandhcc_hackfest2024-webdevelopment-collegeprojects-activity-7233009486540521472-qElV?utm_source=share&utm_medium=member_desktop&rcm=ACoAAELhbosBAlFWLIawHTROqqjyA0jtioWRH-M",
+    "imageUrl": "/uploads/1774813146395-1724483843525.jpg"
+  },
+  {
+    "id": "1774813269725",
+    "title": "Kids Learning Platform",
+    "description": "An interactive learning platform designed to provide structured educational content for children with a user-friendly interface.",
+    "result": "Enhanced learning accessibility and structured content delivery",
+    "tech": [
+      "PHP",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "MySQL"
+    ],
+    "link": "https://www.linkedin.com/posts/sivanandhcc_kidslearningroadmap-learning-growth-activity-7248675312467673088-2uuE",
+    "imageUrl": "/uploads/1774813269718-Screenshot_2026-03-30_011042.png"
+  },
+  {
+    "id": "1774813634943",
+    "title": "Zomato Clone Food Ordering UI",
+    "description": "A responsive food ordering interface replicating core features like restaurant listing, menu browsing, and UI interactions.",
+    "result": "Demonstrates UI/UX replication and frontend development capability",
+    "tech": [
+      "React",
+      "Tailwind",
+      "JavaScript",
+      "Node.js"
+    ],
+    "link": "https://github.com/Sivanandh10/ZOMATO-Clone.git",
+    "imageUrl": "/uploads/1774813634936-Screenshot_2026-03-30_011319.png"
+  },
+  {
+    "id": "1774813766000",
+    "title": "RECILENS – Digital Solution Platform",
+    "description": "A platform focused on delivering scalable digital solutions including web systems, automation, and business tools.",
+    "result": "Building a scalable foundation for real-world business solutions",
+    "tech": [
+      "Next.js",
+      "Tailwind CSS",
+      "Node.js"
+    ],
+    "link": "https://recilens.com",
+    "imageUrl": "/uploads/1774813765996-Screenshot_2026-03-30_011854.png"
+  },
+  {
+    "id": "1774813896487",
+    "title": "Namma Tha Platform",
+    "description": "A localized digital platform aimed at connecting services and users within a specific community ecosystem.",
+    "result": "Designed to support community-based digital interactions",
+    "tech": [
+      "Next.js",
+      "Node.js",
+      "Tailwind CSS"
+    ],
+    "link": "https://namma-tha.recilens.com",
+    "imageUrl": "/uploads/1774813896476-Screenshot_2026-03-30_012044.png"
   }
 ]
