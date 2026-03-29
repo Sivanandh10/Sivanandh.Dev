@@ -1,0 +1,28 @@
+[
+  {
+    "id": "2",
+    "title": "Performance Landing Pages",
+    "description": "Lightning fast landing pages demonstrating absolute focus on business conversions, SEO, and speed.",
+    "result": "Achieved perfect Lighthouse scores.",
+    "tech": [
+      "React",
+      "GSAP",
+      "TailwindCSS"
+    ],
+    "link": "https://recilens.com",
+    "imageUrl": "/uploads/1774809251875-hero-bg.png"
+  },
+  {
+    "id": "3",
+    "title": "Corporate Dashboard",
+    "description": "Enterprise level analytics processing engine built with a sleek minimalistic interface.",
+    "tech": [
+      "React",
+      "Laravel",
+      "SQL",
+      "AWS"
+    ],
+    "result": "Streamlined intelligence operations.",
+    "link": ""
+  }
+]
