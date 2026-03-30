@@ -17,11 +17,11 @@ const fontHandwritten = Caveat({ subsets: ['latin'], variable: '--font-caveat' }
 export const metadata: Metadata = {
   metadataBase: new URL('https://sivanandh.dev'), // Update with actual domain
   title: {
-    default: 'Sivanandh C C | Sivanandh Dev - Digital Business Architect',
-    template: '%s | Sivanandh Dev'
+    default: 'Best Freelance Web Developer in Chennai India | Hire Full Stack Developer for Global Businesses',
+    template: '%s | Sivanandh Dev - Expert Web Developer in Chennai & India'
   },
-  description: 'Portfolio of Sivanandh C C (Sivanandh Dev). Digital Business Architect & Full Stack Developer specializing in highly scalable digital products, high-conversion landing pages, and enterprise web applications.',
-  keywords: ['Sivanandh C C', 'Sivanandh Dev', 'Digital Business Architect', 'Full Stack Developer', 'React Developer', 'Next.js Developer', 'Web Designer Chennai', 'Software Engineer India', 'Ecommerce Developer', 'UI UX Design', 'Tech Consultant'],
+  description: 'Hire the best freelance web developer in Chennai, India. Specializing in high-performance React, Next.js websites for US, UK, Canada, and Australian clients. Expert in E-commerce, SEO, and Full Stack development.',
+  keywords: ['best web developer in chennai', 'freelance web developer india', 'hire full stack developer india', 'web development services chennai', 'remote developer for US clients', 'affordable web designer tamil nadu', 'ecommerce website developer india', 'next.js expert chennai', 'react developer india', 'Sivanandh Dev', 'Sivanandh C C'],
   authors: [{ name: 'Sivanandh C C', url: 'https://sivanandh.dev' }],
   creator: 'Sivanandh C C',
   publisher: 'Sivanandh Dev',
@@ -34,9 +34,9 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'en_IN',
     url: 'https://sivanandh.dev',
-    title: 'Sivanandh C C | Sivanandh Dev - Digital Business Architect',
-    description: 'Transforming complex business problems into elegant, scalable digital realities. Let\'s build your success together.',
-    siteName: 'Sivanandh Dev Portfolio',
+    title: 'Best Freelance Web Developer in Chennai India | Sivanandh Dev',
+    description: 'Expert web development services in Chennai, India for global businesses. High-performance, SEO-optimized digital solutions.',
+    siteName: 'Sivanandh Dev - Best Web Developer in Chennai',
     images: [{
       url: '/hero.png', // Assuming host can serve it or update dynamically
       width: 1200,
@@ -46,8 +46,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sivanandh C C | Digital Business Architect',
-    description: 'Portfolio of Sivanandh C C. Crafting premium web experiences and scalable digital products.',
+    title: 'Hire Best Freelance Web Developer in Chennai India | Sivanandh Dev',
+    description: 'Helping businesses in US, UK, and Australia with high-quality remote web development from India.',
     creator: '@sivanandh_dev', // Keep or remove if unused
     images: ['/hero.png'],
   },

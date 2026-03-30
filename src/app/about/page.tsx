@@ -45,9 +45,12 @@ export default function About() {
 
         {/* Content Area */}
         <div ref={textRef} className="flex flex-col relative space-y-6 md:space-y-8">
-          <h2 className="text-2xl md:text-3xl font-heading font-bold text-white">Crafting Digital Realities</h2>
+          <h2 className="text-2xl md:text-3xl font-heading font-bold text-white">Best Web Developer in Chennai, India for Global Brands</h2>
           <p className="text-base md:text-lg text-text-secondary leading-relaxed border-l-2 border-[#FFD700] pl-6">
-            I am a full stack developer specializing in building scalable web applications, complete product experiences, and high-performance business solutions. I work across frontend, backend, cloud deployment, and design to deliver exactly what drives value.
+            Based in Chennai, India, I have established myself as a top-rated freelance web developer serving a global clientele. I specialize in bridging the gap between complex business requirements and high-performance digital solutions. Whether you are a local startup in Tamil Nadu or an enterprise in the United States, I deliver scalable, secure, and SEO-optimized web products.
+          </p>
+          <p className="text-base md:text-lg text-text-secondary leading-relaxed border-l-2 border-[#FFD700] pl-6">
+            With years of experience as a remote full stack developer, I provide seamless communication and on-time delivery for clients in the UK, Canada, and Australia. My goal is to be the best web developer in Chennai by consistently delivering ROI-focused results via modern technologies like React, Next.js, and advanced Cloud Architecture.
           </p>
 
           <div className="mt-8 space-y-4 bg-[rgba(255,255,255,0.02)] border border-[rgba(255,255,255,0.05)] p-6 rounded-2xl">
